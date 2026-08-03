@@ -23,3 +23,5 @@ import BHeader from './components/BHeader.vue'
   border-radius: 10px;
 }
 </style>
+
+
